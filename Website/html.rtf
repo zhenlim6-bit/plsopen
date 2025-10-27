@@ -1,0 +1,301 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww28600\viewh18000\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!doctype html>\
+<html lang="en">\
+<head>\
+<meta charset="utf-8" />\
+<meta name="viewport" content="width=device-width,initial-scale=1" />\
+<title>For You</title>\
+<link rel="icon" href="data:,">\
+<style>\
+:root\{\
+  --bg: #0f1724;\
+  --card: #0b1220;\
+  --accent: #ff6b6b;\
+  --muted: #a8b0bf;\
+  --glass: rgba(255,255,255,0.03);\
+  --radius: 16px;\
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;\
+\}\
+*\{box-sizing:border-box\}\
+body\{\
+  margin:0;\
+  min-height:100vh;\
+  background:\
+    radial-gradient(800px 400px at 10% 10%, rgba(255,107,107,0.06), transparent 8%),\
+    linear-gradient(180deg,#071023 0%, var(--bg) 100%);\
+  color: #e6eef8;\
+  display:flex;\
+  flex-direction:column;\
+  gap:24px;\
+\}\
+header\{\
+  display:flex;\
+  justify-content:space-between;\
+  align-items:center;\
+  padding:18px 28px;\
+  backdrop-filter: blur(6px);\
+  position:sticky;\
+  top:0;\
+  z-index:50;\
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);\
+\}\
+.brand\{display:flex;gap:12px;align-items:center\}\
+.logo\{\
+  width:42px;height:42px;border-radius:10px;\
+  background:linear-gradient(135deg,var(--accent),#ffa8a8);\
+  display:grid;place-items:center;font-weight:700;color:#fff;font-size:18px\
+\}\
+h1\{margin:0;font-size:18px\}\
+main\{max-width:1100px;margin:0 auto;padding:20px;width:100%;\}\
+.hero\{\
+  display:grid;\
+  grid-template-columns: 1fr 380px;\
+  gap:24px;\
+  align-items:center;\
+  margin-top:12px;\
+\}\
+@media(max-width:900px)\{\
+  .hero\{grid-template-columns:1fr; padding:10px\}\
+  .hero .panel.right\{order:-1\}\
+\}\
+.card\{\
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));\
+  border-radius:var(--radius);\
+  padding:20px;\
+  box-shadow: 0 6px 30px rgba(4,9,20,0.6);\
+\}\
+.intro h2\{margin:0 0 8px 0;font-size:26px\}\
+.intro p\{margin:0;color:var(--muted)\}\
+.photo\{\
+  width:100%;\
+  aspect-ratio: 3/4;\
+  border-radius:12px;\
+  background-size:cover;\
+  background-position:center;\
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);\
+  position:relative;\
+  overflow:hidden;\
+\}\
+.play-overlay\{\
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);\
+  background:var(--glass);padding:10px 18px;\
+  border-radius:999px;display:flex;gap:10px;align-items:center;\
+  font-weight:600;color:#fff;cursor:pointer;\
+  animation: glow 1.6s infinite alternate;\
+\}\
+@keyframes glow\{\
+  0%\{box-shadow:0 0 8px rgba(255,107,107,0.4);\}\
+  100%\{box-shadow:0 0 16px rgba(255,107,107,0.8);\}\
+\}\
+.controls\{display:flex;gap:12px;align-items:center\}\
+.btn\{\
+  background:linear-gradient(90deg,var(--accent),#ff8a8a);\
+  border:0;padding:10px 14px;border-radius:999px;\
+  color:#061421;font-weight:700;cursor:pointer;\
+\}\
+.gallery\{\
+  margin-top:18px;\
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;\
+\}\
+@media(max-width:800px)\{.gallery\{grid-template-columns:repeat(2,1fr)\}\}\
+.thumb\{height:110px;border-radius:10px;background-size:cover;background-position:center;\
+  cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,0.5)\}\
+.letters\{margin-top:20px;display:grid;gap:12px\}\
+.letter\{\
+  padding:18px;border-radius:12px;\
+  background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));\
+  position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.03)\
+\}\
+.letter h3\{margin:0 0 8px 0;color:#fff\}\
+.typewriter\{\
+  font-family: "Georgia", serif;\
+  color: #f3f8ff;\
+  line-height:1.6;\
+  white-space:pre-wrap;\
+  min-height:48px;\
+\}\
+.modal\{\
+  position:fixed;inset:0;display:none;place-items:center;\
+  background:rgba(2,6,12,0.7);z-index:200;\
+\}\
+.modal.open\{display:grid\}\
+.modal-img\{max-width:92%;max-height:88%;border-radius:12px;\
+  box-shadow: 0 18px 60px rgba(0,0,0,0.7);\}\
+footer\{padding:18px 24px;color:var(--muted);text-align:center\}\
+a.link\{color:var(--accent);text-decoration:none;font-weight:600\}\
+</style>\
+</head>\
+<body>\
+<header>\
+  <div class="brand">\
+    <div class="logo">\uc0\u10084 </div>\
+    <div>\
+      <h1>For You</h1>\
+      <div style="font-size:12px;color:var(--muted)">A little page I made</div>\
+    </div>\
+  </div>\
+  <nav class="controls" aria-label="Main controls">\
+    <a class="link" href="#letters">Read my letters</a>\
+  </nav>\
+</header>\
+\
+<main>\
+<section class="hero">\
+<div class="card intro panel left" aria-labelledby="greeting">\
+<h2 id="greeting">Hey \'97 it's me.</h2>\
+<p>I made this to tell you something I couldn\'92t say the right way before. Scroll through and read the letters when you\'92re ready.</p>\
+\
+<div class="letters" id="letters" aria-live="polite">\
+<article class="letter">\
+<h3>Letter 1</h3>\
+<div class="typewriter" data-text="I remember the first time we laughed until our stomachs hurt. You have been the kindest part of my days."></div>\
+</article>\
+\
+<article class="letter">\
+<h3>Letter 2</h3>\
+<div class="typewriter" data-text="If I could go back I would listen better and be kinder to myself. I still think of you often, and I still care."></div>\
+</article>\
+\
+<article class="letter">\
+<h3>Letter 3</h3>\
+<div class="typewriter" data-text="No pressure. I just wanted you to know one thing: I love you. Whatever you want next, I\'92ll respect it."></div>\
+</article>\
+</div>\
+</div>\
+\
+<aside class="card panel right" aria-label="Photos & music">\
+<div class="photo" id="main-photo" style="background-image: url('images/main.jpg');" role="img" aria-label="A picture of us">\
+  <div class="play-overlay" id="spotify-overlay">Tap to play music</div>\
+</div>\
+\
+<!-- Spotify Playlist Embed -->\
+<iframe id="spotify-embed" style="border-radius:12px; margin-top: 16px;"\
+src="https://open.spotify.com/embed/playlist/5Xl8EBeT61Q5z6TmgjQU0P?si=05e5a82df3b740cd&pt=32ebd994469ae35255a41c7acba12cb1"\
+width="100%" height="152" frameborder="0"\
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"\
+loading="lazy"></iframe>\
+\
+<div class="gallery" id="gallery">\
+<div class="thumb" style="background-image:url('images/p1.jpg')" data-full="images/p1.jpg" aria-label="photo 1" tabindex="0"></div>\
+<div class="thumb" style="background-image:url('images/p2.jpg')" data-full="images/p2.jpg" aria-label="photo 2" tabindex="0"></div>\
+<div class="thumb" style="background-image:url('images/p3.jpg')" data-full="images/p3.jpg" aria-label="photo 3" tabindex="0"></div>\
+<div class="thumb" style="background-image:url('images/p4.jpg')" data-full="images/p4.jpg" aria-label="photo 4" tabindex="0"></div>\
+<div class="thumb" style="background-image:url('images/p5.jpg')" data-full="images/p5.jpg" aria-label="photo 5" tabindex="0"></div>\
+<div class="thumb" style="background-image:url('images/p6.jpg')" data-full="images/p6.jpg" aria-label="photo 6" tabindex="0"></div>\
+</div>\
+</aside>\
+</section>\
+</main>\
+\
+<div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-hidden="true">\
+<img class="modal-img" src="" alt="Full size photo">\
+</div>\
+\
+<footer>\
+<small style="display:block;margin-bottom:6px;color:var(--muted)">Made with care.</small>\
+<small><em>If you want me to remove this page at any time, just say the word \'97 I promise.</em></small>\
+</footer>\
+\
+<script>\
+/* ---------- gallery lightbox ---------- */\
+const gallery = document.getElementById('gallery');\
+const lightbox = document.getElementById('lightbox');\
+const modalImg = document.querySelector('.modal-img');\
+\
+function openLightbox(src, alt)\{\
+  modalImg.src = src;\
+  modalImg.alt = alt || 'Photo';\
+  lightbox.classList.add('open');\
+  lightbox.setAttribute('aria-hidden', 'false');\
+\}\
+function closeLightbox()\{\
+  lightbox.classList.remove('open');\
+  lightbox.setAttribute('aria-hidden', 'true');\
+  modalImg.src = '';\
+\}\
+gallery.addEventListener('click',(e)=>\{\
+  const t = e.target.closest('.thumb');\
+  if(!t) return;\
+  openLightbox(t.dataset.full, t.getAttribute('aria-label'));\
+\});\
+gallery.addEventListener('keydown',(e)=>\{\
+  if(e.key === 'Enter' || e.key === ' ') \{\
+    const t = e.target.closest('.thumb');\
+    if(t) openLightbox(t.dataset.full, t.getAttribute('aria-label'));\
+  \}\
+\});\
+lightbox.addEventListener('click', (e)=>\{\
+  if(e.target === lightbox || e.target === modalImg) closeLightbox();\
+\});\
+document.addEventListener('keydown',(e)=>\{ if(e.key === 'Escape') closeLightbox(); \});\
+\
+/* ---------- typewriter effect for letters ---------- */\
+function typeWriter(el, text, speed=20)\{\
+  let i = 0;\
+  el.textContent = '';\
+  const step = ()=> \{\
+    if(i < text.length)\{\
+      el.textContent += text.charAt(i);\
+      i++;\
+      setTimeout(step, speed + Math.random()*25);\
+    \}\
+  \};\
+  step();\
+\}\
+\
+document.querySelectorAll('.typewriter').forEach(el => \{\
+  const txt = el.dataset.text || '';\
+  const obs = new IntersectionObserver((entries, observer)=>\{\
+    entries.forEach(entry=>\{\
+      if(entry.isIntersecting)\{\
+        typeWriter(el, txt);\
+        observer.unobserve(entry.target);\
+      \}\
+    \});\
+  \}, \{threshold:0.4\});\
+  obs.observe(el);\
+\});\
+\
+/* set main photo to first gallery image if exists */\
+const firstThumb = document.querySelector('.thumb');\
+if(firstThumb)\{\
+  document.getElementById('main-photo').style.backgroundImage = firstThumb.style.backgroundImage;\
+\}\
+document.getElementById('main-photo').addEventListener('click', ()=>\{\
+  const bg = getComputedStyle(document.getElementById('main-photo')).backgroundImage;\
+  const urlMatch = bg.match(/url\\(["']?(.+?)["']?\\)/);\
+  const url = urlMatch ? urlMatch[1] : (firstThumb ? firstThumb.dataset.full : '');\
+  if(url) openLightbox(url, 'Main photo');\
+\});\
+\
+/* ---------- Spotify autoplay with overlay ---------- */\
+const spotifyEmbed = document.getElementById('spotify-embed');\
+const overlay = document.getElementById('spotify-overlay');\
+\
+function playSpotify() \{\
+  // try to focus iframe to allow autoplay\
+  spotifyEmbed.contentWindow.focus();\
+  // hide overlay\
+  overlay.style.display = 'none';\
+\}\
+\
+overlay.addEventListener('click', playSpotify);\
+\
+// Optional: attempt autoplay on page load (may be blocked by browser)\
+window.addEventListener('load', () => \{\
+  try \{ playSpotify(); \} catch(e)\{ /* ignored if blocked */ \}\
+\});\
+\
+/* accessibility: focus outlines for keyboard users */\
+document.body.addEventListener('mousedown', ()=> document.documentElement.style.setProperty('outline-style','none'));\
+document.body.addEventListener('keydown', ()=> document.documentElement.style.removeProperty('outline-style'));\
+</script>\
+</body>\
+</html>\
+}
